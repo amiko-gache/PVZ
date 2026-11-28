@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Patrick Hand", cursive;
+}
+/*header */
+header {
+  background-color: green;
+  color: #fff;
+  padding: 24px 36px;
+  display: flex;
+  justify-content: space-evenly;
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+}
+.logo {
+  display: flex;
+  font-size: 30px;
+  gap: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-style: italic;
+}
+nav {
+  display: flex;
+  gap: 16px;
+}
+.nav-link {
+  color: #fff;
+  font-size: 24px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease-in;
+}
+.nav-link:hover {
+  transform: scale(1.1);
+}
+/*hero */
+.hero-section {
+  background-image: url(../images/dkl1uld-cc147c6a-a370-47c4-89a3-cfe9cc3f111c.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 64px;
+}
+.hero-content {
+  color: rgb(53, 53, 53);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  animation: zoom 1s ease forwards;
+}
+.hero-title {
+  font-size: 48px;
+}
+.hero-text {
+  font-size: 24px;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+.cards-section {
+    padding: 30px;
+}
+
+.card-title {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.card-text {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    
+}
+
+.card-image {
+  object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/*footer */
+footer {
+  background-color:rgb(72, 2, 112) ;
+  padding: 24px 36px;
+  color: white;
+  margin-top: 200p;
+}
